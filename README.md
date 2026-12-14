@@ -15,7 +15,7 @@ Architected for seamless user experience, it integrates a **LINE messaging chatb
 This tool goes beyond simple expense logging by offering **AI-driven burn rate projections**, multi-currency dynamic budgeting, and dual-axis financial modeling.
 
 ### 📸 Dashboard Preview
-> Released soon!!
+> Screenshots are available in the companion [Power BI repository](https://github.com/fuwei-tsai/powerbi-personal-finance-dashboard), which visualizes the same pipeline.
 
 ---
 
@@ -45,7 +45,7 @@ For developers or professors who wish to run this project locally:
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/Eve-tsai/ai-expense-dashboard.git
+git clone https://github.com/fuwei-tsai/ai-expense-dashboard.git
 cd ai-expense-dashboard
 ```
 
